@@ -315,9 +315,9 @@ Jumlah semua elemen privat adalah `56`, sehingga `q = 61` lebih besar dari jumla
 
 Rumus:
 
-\[
+```math
 b_i = (r \times w_i) \bmod q
-\]
+```
 
 Dengan `r = 17` dan `q = 61`, hasil kunci publik adalah:
 
@@ -330,11 +330,11 @@ Public key  : [34, 51, 58, 55, 22]
 
 Rumus enkripsi:
 
-\[
+```math
 C = \sum_{i=1}^{n} m_i b_i
-\]
+```
 
-`m_i` adalah bit pesan dan `b_i` adalah elemen kunci publik pada posisi yang sama. Jika bit bernilai `1`, elemen kunci publik dijumlahkan. Jika bit bernilai `0`, elemen tersebut dilewati.
+$m_i$ adalah bit pesan dan $b_i$ adalah elemen kunci publik pada posisi yang sama. Jika bit bernilai `1`, elemen kunci publik dijumlahkan. Jika bit bernilai `0`, elemen tersebut dilewati.
 
 Contoh pesan:
 
@@ -356,23 +356,23 @@ Jadi ciphertext adalah `147`.
 
 Pertama, program mencari invers modular dari `r` terhadap `q`:
 
-\[
+```math
 17 \times 18 \bmod 61 = 1
-\]
+```
 
 Dengan demikian, invers modularnya adalah `18`.
 
 Selanjutnya:
 
-\[
+```math
 C' = (C \times r^{-1}) \bmod q
-\]
+```
 
 Untuk ciphertext `147`:
 
-\[
+```math
 C' = (147 \times 18) \bmod 61 = 23
-\]
+```
 
 Program kemudian mencari subset dari deret privat `[2, 3, 7, 14, 30]` yang jumlahnya `23`. Karena deret privat bersifat superincreasing, program menggunakan pendekatan Greedy dari elemen terbesar ke terkecil:
 
