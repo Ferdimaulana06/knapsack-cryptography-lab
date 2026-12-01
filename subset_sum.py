@@ -9,10 +9,10 @@ from itertools import product
 
 
 # 1. DATA ANGKA
-numbers = [2, 4, 8]
+numbers = [2, 3, 5, 7]
 
 # 2. TARGET PENJUMLAHAN
-target = 7
+target = 10
 
 # 3. MENYIMPAN HASIL YANG DITEMUKAN
 solutions = []
