@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Referensi eksternal (clone repo wizardkids) — tidak di-push
+reference-wizardkids/
+
+# OS
+Thumbs.db
+.DS_Store
